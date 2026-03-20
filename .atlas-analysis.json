@@ -1,0 +1,50 @@
+{
+  "projectType": "frontend",
+  "projectName": "Dashi",
+  "projectDescription": "A Next.js frontend with Tauri desktop integration offering interactive vector animations and AI-powered audio transcription.",
+  "theme": "willow",
+  "primaryColor": "#7c7c7c",
+  "lightColor": "#070707",
+  "darkColor": "#c4c4c4",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Components",
+        "pages": [
+          "components/button",
+          "components/card",
+          "components/input",
+          "components/musicnotes",
+          "components/dashimain"
+        ]
+      },
+      {
+        "group": "Guides",
+        "pages": [
+          "guides/theming",
+          "guides/usage"
+        ]
+      },
+      {
+        "group": "Contribution",
+        "pages": [
+          "contributing"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Interactive vector animations",
+    "Audio transcription via Groq",
+    "Tauri desktop integration",
+    "Letta AI client integration",
+    "Reusable UI components"
+  ],
+  "publicApiSurface": [
+    "cn (utils)",
+    "useVoiceRecorder (hook)",
+    "generate_response (Letta client)",
+    "process_audio (Tauri command)",
+    "transcribe (Tauri command)"
+  ]
+}
